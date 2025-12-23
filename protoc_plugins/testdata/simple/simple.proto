@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package testSimple;
+
+service SimpleService {
+    rpc SimpleMethod (SimpleMessage) returns (SimpleMessage) {
+    }
+}
+
+message SimpleMessage {
+    optional int32 id = 1;
+    optional string name = 2;
+}
