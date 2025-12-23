@@ -14,9 +14,9 @@ import (
 
 	"github.com/roadrunner-server/endure/v2/dep"
 	"github.com/roadrunner-server/errors"
-	"github.com/Sinersis/grpc/v5/api"
-	"github.com/Sinersis/grpc/v5/codec"
-	"github.com/Sinersis/grpc/v5/proxy"
+	"github.com/roadrunner-plugin/grpc/v5/api"
+	"github.com/roadrunner-plugin/grpc/v5/codec"
+	"github.com/roadrunner-plugin/grpc/v5/proxy"
 	"github.com/roadrunner-server/pool/pool"
 	"github.com/roadrunner-server/pool/state/process"
 	"go.uber.org/zap"
